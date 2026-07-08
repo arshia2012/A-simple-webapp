@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<url>
+<loc>http://acdr.local/</loc>
+</url>
+
+<url>
+<loc>http://acdr.local/about.html</loc>
+</url>
+
+<url>
+<loc>http://acdr.local/departments.html</loc>
+</url>
+
+<url>
+<loc>http://acdr.local/employees.html</loc>
+</url>
+
+<url>
+<loc>http://acdr.local/downloads.html</loc>
+</url>
+
+<url>
+<loc>http://acdr.local/contact.html</loc>
+</url>
+
+</urlset>

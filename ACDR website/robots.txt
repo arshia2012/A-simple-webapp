@@ -1,0 +1,7 @@
+User-agent: *
+
+Disallow: /backup/
+Disallow: /old/
+Disallow: /uploads/
+
+Sitemap: /sitemap.xml

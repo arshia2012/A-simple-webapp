@@ -1,0 +1,6 @@
+ACDR Network Policy
+
+- Do not share passwords.
+- Lock your workstation.
+- Report suspicious emails.
+- VPN access is required outside the office.
